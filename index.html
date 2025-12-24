@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Code Check</title>
+</head>
+<body>
+  <input id="code" placeholder="Введите код">
+  <button onclick="check()">OK</button>
+  <p id="result"></p>
+
+  <script>
+    function check() {
+      const input = document.getElementById("code").value;
+      const result = document.getElementById("result");
+
+      if (input === "SUDO") {
+        result.textContent = "Bratik";
+      } else {
+        result.textContent = "Неверный код";
+      }
+    }
+  </script>
+</body>
+</html>
